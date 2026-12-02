@@ -17,6 +17,24 @@ npm run dev
 
 打开 Vite 输出的地址，默认 `http://localhost:3000`。开发环境默认启用 Mock，登录演示账号为 `admin` / `123456`。Mock 不校验登录密码，也不提供真实鉴权，请勿作为公开服务部署。
 
+## 界面预览
+
+### 工作台
+
+![工作台展示业务指标、本周处理进度和待办事项](./docs/screenshots/dashboard.png)
+
+### 登录页
+
+![后台登录页及演示账号提示](./docs/screenshots/login.png)
+
+### 用户管理
+
+![用户管理页面展示筛选条件、角色、账号状态和行内操作](./docs/screenshots/user-management.png)
+
+### 分步表单
+
+![分步创建项目表单的第 1 步，填写项目名称、负责人和说明](./docs/screenshots/step-form.png)
+
 ## 验证
 
 ```bash

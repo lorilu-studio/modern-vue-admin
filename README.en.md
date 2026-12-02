@@ -17,6 +17,24 @@ npm run dev
 
 Open the Vite URL, normally `http://localhost:3000`. The development mock uses `admin` / `123456`. Mock login does not validate passwords and must not be deployed as a public authentication service.
 
+## Screenshots
+
+### Dashboard
+
+![Dashboard showing business metrics, weekly progress, and tasks](./docs/screenshots/dashboard.png)
+
+### Sign-in page
+
+![Admin sign-in form with a demo account hint](./docs/screenshots/login.png)
+
+### User management
+
+![User management page with filters, roles, account statuses, and row actions](./docs/screenshots/user-management.png)
+
+### Multi-step form
+
+![First step of the project creation form with fields for name, owner, and description](./docs/screenshots/step-form.png)
+
 ## Checks
 
 ```bash
