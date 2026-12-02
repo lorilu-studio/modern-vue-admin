@@ -80,11 +80,18 @@
         <el-switch v-model="settingsStore.watermarkEnabled" />
       </div>
     </section>
+
+    <template #footer>
+      <small class="settings-version">
+        当前版本 v{{ defaultSettings.version }}
+      </small>
+    </template>
   </el-drawer>
 </template>
 
 <script setup lang="ts">
 import { useSettingsStore, usePermissionStore, useAppStore } from "@/store";
+import defaultSettings from "@/settings";
 import { LayoutEnum } from "@/enums/LayoutEnum";
 import { ThemeEnum } from "@/enums/ThemeEnum";
 import { SizeEnum } from "@/enums/SizeEnum";
@@ -186,5 +193,10 @@ function findOutermostParent(tree: any[], findName: string) {
 .setting-item--stack {
   display: grid;
   gap: 10px;
+}
+
+.settings-version {
+  font-size: 12px;
+  color: var(--app-text-secondary);
 }
 </style>

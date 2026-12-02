@@ -61,6 +61,7 @@ const icons: Record<string, Component> = {
   backtop: ArrowUpToLine,
   bell: Bell,
   calendar: CalendarDays,
+  "chevron-down": ChevronDown,
   "circle-check": CircleCheck,
   "circle-x": CircleX,
   close: X,

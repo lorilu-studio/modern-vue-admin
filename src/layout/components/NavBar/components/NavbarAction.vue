@@ -74,7 +74,7 @@
           {{ userInitial }}
         </span>
         <span class="user-name">{{ userStore.user.username || "管理员" }}</span>
-        <AppIcon class="user-arrow" name="arrow-up" :size="14" />
+        <AppIcon name="chevron-down" :size="14" />
       </button>
       <template #dropdown>
         <el-dropdown-menu>
@@ -226,10 +226,6 @@ function logout() {
   color: var(--app-primary);
   background: var(--app-primary-soft);
   border-radius: 8px;
-}
-
-.user-arrow {
-  width: 12px;
 }
 
 .message-panel {

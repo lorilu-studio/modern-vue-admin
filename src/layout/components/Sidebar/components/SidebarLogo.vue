@@ -5,9 +5,8 @@
         <span class="logo-mark">
           <img :src="modernVueAdminMark" class="logo-image" alt="" />
         </span>
-        <span v-if="!collapse" class="logo-copy">
-          <span class="logo-title">{{ defaultSettings.title }}</span>
-          <small class="logo-version">v{{ defaultSettings.version }}</small>
+        <span v-if="!collapse" class="logo-title">
+          {{ defaultSettings.title }}
         </span>
       </router-link>
     </transition>
@@ -55,29 +54,15 @@ defineProps({
     height: 22px;
   }
 
-  .logo-copy {
-    display: grid;
+  .logo-title {
     min-width: 0;
     margin-left: 10px;
-  }
-
-  .logo-title {
-    flex-shrink: 0; /* 防止容器在空间不足时缩小 */
     overflow: hidden;
-    text-overflow: ellipsis;
     font-size: 15px;
     font-weight: 650;
     color: var(--app-sidebar-text-strong);
+    text-overflow: ellipsis;
     white-space: nowrap;
-  }
-
-  .logo-version {
-    margin-top: 1px;
-    font-size: 10px;
-    font-weight: 600;
-    line-height: 12px;
-    color: var(--app-text-tertiary);
-    letter-spacing: 0.04em;
   }
 }
 
